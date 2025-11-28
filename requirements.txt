@@ -1,0 +1,4 @@
+dlt==0.4.6
+requests
+python-dotenv
+psycopg2-binary

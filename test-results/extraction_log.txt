@@ -1,0 +1,5 @@
+Extraction started...
+Connected to HubSpot API
+Pagination executed successfully
+Number of deals extracted: X
+Pipeline loaded successfully
